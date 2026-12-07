@@ -1,0 +1,53 @@
+{
+ "format": "mobile",
+ "theme": "esc-vermilion",
+ "slides": [
+  {
+   "part": "schedule_esc",
+   "kicker": "SATURDAY CLASS",
+   "date": "3월 6일",
+   "title": "수업 일정과 꼭 챙길 것",
+   "brand_label": "MORAK",
+   "items": [
+    [
+     "09:30",
+     "도착 · 준비",
+     "2층 작업실",
+     "map-pin"
+    ],
+    [
+     "10:00~11:30",
+     "반죽",
+     "계량 → 오토리즈 → 접기",
+     "note-pencil"
+    ],
+    [
+     "11:30~12:00",
+     "시식 · 휴식",
+     "",
+     "coffee"
+    ],
+    [
+     "12:00~12:30",
+     "성형 · 마무리",
+     "냉장 발효 넣기",
+     "check-circle"
+    ]
+   ],
+   "actions": [
+    [
+     "clock",
+     "09:30까지 2층 작업실 도착"
+    ],
+    [
+     "t-shirt",
+     "소매를 걷을 수 있는 옷"
+    ],
+    [
+     "shopping-bag",
+     "빵 담아 갈 가방 챙기기"
+    ]
+   ]
+  }
+ ]
+}

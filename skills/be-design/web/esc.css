@@ -1,0 +1,44 @@
+/* esc web tokens — same values as themes/esc-vermilion.json.
+   Paste this block at the top of the page's <style>, then map the page's own
+   variables and rules onto these tokens. Swap the accent block for another theme. */
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css");
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap");
+
+:root {
+  /* paper and ink */
+  --esc-paper: #F7F3EA;
+  --esc-panel: #ECE7DA;
+  --esc-line: #D3CDBE;
+  --esc-ink: #1F1F1F;
+  --esc-ink2: #57534B;
+  --esc-ink3: #918C80;
+  /* the one accent (esc-vermilion). esc-ivory: #0047FF / #0030B3 / #DCE6FF */
+  --esc-accent: #FF3B00;
+  --esc-accent-dark: #C22D00;
+  --esc-accent-tint: #FFE3DA;
+  --esc-on-accent: #F7F3EA;
+  /* type */
+  --esc-sans: "Pretendard", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+  --esc-mono: "JetBrains Mono", "Consolas", monospace;
+  /* shape: thin rules, small radius, no drop shadows */
+  --esc-rule: 1px solid var(--esc-line);
+  --esc-rule-strong: 2px solid var(--esc-ink);
+  --esc-radius: 4px;
+}
+
+/* building blocks — use these names or copy the declarations into existing rules */
+.esc-page { background: var(--esc-paper); color: var(--esc-ink); font-family: var(--esc-sans); line-height: 1.6; }
+.esc-display { font-weight: 800; letter-spacing: -0.02em; line-height: 1.05; }
+.esc-label { font-family: var(--esc-mono); font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--esc-ink2); }
+.esc-number { font-weight: 800; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
+.esc-rule-top { border-top: var(--esc-rule-strong); }
+.esc-accent { color: var(--esc-accent); }
+
+/* the keycap mark: [esc] */
+.esc-key {
+  display: inline-flex; align-items: flex-end; justify-content: flex-start;
+  width: 2.6em; height: 2.6em; padding: 0.35em 0.45em;
+  background: var(--esc-accent); color: var(--esc-on-accent);
+  font-family: var(--esc-mono); font-weight: 700; font-size: 0.9em; line-height: 1;
+  border-radius: 0.35em; box-shadow: inset 0 -0.22em 0 var(--esc-accent-dark);
+}

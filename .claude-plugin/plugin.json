@@ -1,0 +1,17 @@
+{
+  "name": "be-design",
+  "description": "Decide a design by interview (from your template or from scratch), then build editable PowerPoint decks with it",
+  "version": "1.0.0",
+  "author": {
+    "name": "B:Essential"
+  },
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "design",
+    "powerpoint",
+    "pptx",
+    "slides",
+    "korean"
+  ]
+}

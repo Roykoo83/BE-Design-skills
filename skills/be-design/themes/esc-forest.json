@@ -1,0 +1,117 @@
+{
+ "name": "esc-forest",
+ "note": "esc 스타일 · 짙은 초록, 연회색, 라임 한 색.",
+ "colors": {
+  "brand": "#C6FF4D",
+  "brand_dark": "#9AD41F",
+  "brand_soft": "#5E7F2A",
+  "brand_tint": "#EEFFC9",
+  "on_brand": "#0B392B",
+  "ink": "#0B392B",
+  "ink2": "#3F5F53",
+  "ink3": "#7C9188",
+  "paper": "#E6E8E1",
+  "panel": "#D8DBD2",
+  "line": "#BFC4B8",
+  "white": "#FFFFFF",
+  "accent": "#C6FF4D"
+ },
+ "type": {
+  "display": {
+   "size": {
+    "deck": 96,
+    "page": 64
+   },
+   "weight": 900,
+   "spacing": -0.02,
+   "line": 1.05
+  },
+  "title": {
+   "size": {
+    "deck": 46,
+    "page": 30
+   },
+   "weight": 800,
+   "spacing": -0.02,
+   "line": 1.15
+  },
+  "heading": {
+   "size": {
+    "deck": 28,
+    "page": 18
+   },
+   "weight": 700,
+   "spacing": -0.01,
+   "line": 1.25
+  },
+  "lead": {
+   "size": {
+    "deck": 26,
+    "page": 15
+   },
+   "weight": 500,
+   "spacing": -0.01,
+   "line": 1.4
+  },
+  "body": {
+   "size": {
+    "deck": 21,
+    "page": 12.5
+   },
+   "weight": 400,
+   "spacing": 0,
+   "line": 1.45
+  },
+  "caption": {
+   "size": {
+    "deck": 15,
+    "page": 9.5
+   },
+   "weight": 500,
+   "spacing": 0,
+   "line": 1.3
+  },
+  "eyebrow": {
+   "size": {
+    "deck": 17,
+    "page": 11
+   },
+   "weight": 800,
+   "spacing": 0.08,
+   "line": 1.2
+  },
+  "number": {
+   "size": {
+    "deck": 64,
+    "page": 34
+   },
+   "weight": 800,
+   "spacing": 0,
+   "line": 1.0
+  }
+ },
+ "fonts": {
+  "display": {
+   "ea": "Pretendard ExtraBold"
+  },
+  "body": {
+   "ea": {
+    "400": "Pretendard",
+    "500": "Pretendard Medium",
+    "600": "Pretendard SemiBold",
+    "700": "Pretendard|b",
+    "800": "Pretendard ExtraBold"
+   }
+  },
+  "numeric": {
+   "ea": "Pretendard ExtraBold"
+  },
+  "label": {
+   "ea": "Pretendard SemiBold",
+   "latin": {
+    "400": "JetBrains Mono",
+    "700": "JetBrains Mono|b"
+   }
+  }
+ }
+}

@@ -1,0 +1,17 @@
+# your own material never goes into the repository
+data/template/*
+data/content/*
+data/web/*
+work/*
+out/*
+!**/.keep
+!data/content/sample_baking_class.md
+!data/template/sample_template.pptx
+
+__pycache__/
+*.pyc
+.DS_Store
+~$*
+*.tmp
+
+!data/**/README.txt

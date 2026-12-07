@@ -1,0 +1,8 @@
+{
+ "name": "휴대폰 하루 일정",
+ "purpose": "메신저로 보낼 하루 일정표. 일정은 세로 타임라인, 해야 할 일은 아래에 따로 묶는다",
+ "format": "mobile",
+ "theme": "campus-blue",
+ "slides": 1,
+ "saved": "2026-12-06"
+}
